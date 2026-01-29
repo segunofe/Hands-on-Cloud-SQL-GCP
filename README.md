@@ -1,9 +1,9 @@
 # Hands-on-Cloud-SQL-GCP
 
-Step 1: Create a VM, 
-Step 2: Create a Cloud SQl server, 
-Step 3: Connect via ssh to your vm, 
-Step 4: Install mysql client 
+Step 1: Create a VM 
+Step 2: Create a Cloud SQl server
+Step 3: Connect via ssh to your vm
+Step 4: Install mysql client
 Step 5: Connect to Cloud sql server 
 Step 6: Create a database in th
 Step 7: Create table inside the database 
